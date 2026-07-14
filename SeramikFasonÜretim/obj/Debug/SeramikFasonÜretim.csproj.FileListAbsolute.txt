@@ -1,0 +1,15 @@
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\bin\Debug\SeramikFasonÜretim.exe.config
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\bin\Debug\SeramikFasonÜretim.exe
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\bin\Debug\SeramikFasonÜretim.pdb
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.csproj.AssemblyReference.cache
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonUretim.Form1.resources
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.Properties.Resources.resources
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.csproj.GenerateResource.cache
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.csproj.CoreCompileInputs.cache
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.exe
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.pdb
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonÜretim.exe.config
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonUretim.Form2.resources
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\obj\Debug\SeramikFasonUretim.Form_İslem.resources
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\bin\Debug\Database1.mdf
+C:\Users\mert_\source\repos\SeramikFasonÜretim\SeramikFasonÜretim\bin\Debug\Database1_log.ldf
